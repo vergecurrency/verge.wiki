@@ -1,0 +1,3 @@
+Welcome to the VERGE wiki!
+
+More coming soon...
