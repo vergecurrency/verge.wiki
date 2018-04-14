@@ -21,7 +21,13 @@ The big zip file will be named like:
 Go ahead and fire off a download of it since it will take a few minutes.  We'll come back to this later in the guide.
 
 ## Installing:
-Verge-QT for Windows isn't really an install as much as it is an "unzip".  Simply create a directory anywhere on your hard drive, and unzip.  
+Verge-QT for Windows isn't really an install as much as it is an "unzip".  Simply create a directory anywhere on your hard drive, and unzip.  It's good practice to call the folder you create the version number.  IE:  C:\Verge402\
+
+## "Upgrading":
+
+On the flip side, there's nothing to really "uninstall" either if you have older versions.  If this is an "upgrade", there's nothing to really uninstall.  Just follow the install steps and create a new folder called C:\Verge###\ , and unzip the new files to that directory.  It's perfectly acceptable to have multiple versions.  There's no real need after a certain point in time, and older versions eventually stop working outright.  
+
+Just make sure you don't confuse yourself if you do this.  Make sure that no matter what versions you have on your hard drive, you are RUNNING the latest !
 
 ## Running:
 Run verge-qt.exe.
