@@ -11,10 +11,9 @@ The file for windows will be labeled as such.  You don't need the sourcecode.zip
 ### Optional but you really want this:
 1) https://www.verge-blockchain.com/
 
-Download blockchain
-
-zip file will be named like:
-server1_QT-Wallet_v4.x_Verge-Blockchain_2018-April-12.zip
+The big zip file will be named like: 
+> server1_QT-Wallet_v4.x_Verge-Blockchain_2018-April-12.zip
+Go ahead and fire off a download of it since it will take a few minutes.  We'll come back to this later in the guide.
 
 ## Installing:
 Verge-QT for Windows isn't really an install as much as it is an "unzip".  Simply create a directory anywhere on your hard drive, and unzip.  
