@@ -13,7 +13,7 @@
 
 ### Windows
 
-[Verge QT - Windows Guide for Newbies](https://github.com/vergecurrency/VERGE/wiki/Windows-Verge-QT-Wallet-101---Complete-Newbie-Guide)
+[Verge QT Wallet - Windows Guide for Beginners](https://github.com/vergecurrency/VERGE/wiki/Windows-Verge-QT-Wallet-Beginner's-Guide)
 
 ### Mac
 [Install Walk-through - YouTube Video by XVGMonk](https://www.youtube.com/watch?v=R48e1mp_5qA)
