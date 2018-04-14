@@ -26,17 +26,24 @@ Check the Electrum "clearnet" FAQs & Common Issues page for assistance with the 
 3.  Update your network.py  
 a)  Browse to: https://github.com/vergecurrency/electrum-xvg-tor/blob/master/lib/network.py  
 b)  Right click on the "Raw" button towards the top right of the page, and "Save Link As"  
-
 ![](http://www.understudied.com/vergeelectrumtorpics/3_raw_save.png)  
 
-c)  Explore your drive to where you have Electrum-XVG files installed  
-d)  Go into the lib folder  
-e)  Replace the existing network.py with the network.py you downloaded  
+c) Explore your drive to where you have Electrum-XVG files installed  
+d) Go into the _**lib**_ folder  
+e) Replace the existing network.py with the network.py you downloaded 
+
+
+ 
 
 ![](http://www.understudied.com/vergeelectrumtorpics/2_tor_lib.png)  
 
 
-If you are still having issues -- tinker around with the Network Settings screen.  Try using SSL, select each server individually and CHECK autoconnect / etc.  Be patient and connections will come!
+If you are still having issues -- tinker around with the Network Settings screen.  Try:  
+-using/not using SSL  
+-select each server individually and CHECK autoconnect  
+-change the proxy
+
+Most of all, just try to be patient!
 
 
 # Stuck Broadcasting a transaction
