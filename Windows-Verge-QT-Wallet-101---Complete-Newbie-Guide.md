@@ -144,11 +144,12 @@ E V E R Y time you make a transaction, you need to back up your wallet.dat file 
 Back up top in the download section, I said that downloading the "bootstrap" was optional.  This is where it comes in.
 
 You have 2 options:  
-	1)  Sync from scratch -- nothing wrong with this.  It may take a couple days.
+1. Sync from scratch -- nothing wrong with this.  It may take a couple days.
 
 ![](http://www.understudied.com/vergeqtpics/6_syncingfromscratch.png)
-	
-	2)  Download the bootstrap from https://www.verge-blockchain.com/
+
+2. Download the bootstrap from https://www.verge-blockchain.com/
+
 After download, close down Verge-QT, go back to the "Data Directory" (C:\Users\YOU\AppData\Roaming\Verge) and unzip the bootstrap there, replacing all existing files
 
 ![](http://www.understudied.com/vergeqtpics/21_bootstrap.png)
