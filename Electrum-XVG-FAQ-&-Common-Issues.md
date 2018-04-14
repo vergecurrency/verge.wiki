@@ -4,10 +4,10 @@ This is for the "clearnet" "non-tor" electrum only:
 Check the Electrum Tor FAQs & Common Issues page for assistance with that
 
 Index:   
-[No Connections / Not Connected](https://github.com/vergecurrency/VERGE/wiki/_new#no-connections--not-connected)  
-[Stuck Broadcasting a Transaction](https://github.com/vergecurrency/VERGE/wiki/_new#stuck-broadcasting-a-transaction)  
-[TX Rejected](https://github.com/vergecurrency/VERGE/wiki/_new#tx-rejected)  
-    
+[No Connections / Not Connected](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#no-connections--not-connected)  
+[Stuck Broadcasting a Transaction](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#stuck-broadcasting-a-transaction)  
+[TX Rejected](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#tx-rejected)  
+
 
 ***
 
@@ -50,7 +50,7 @@ You can tinker around with selecting one of the e1,e2,e3 servers and checking th
 
 # Stuck Broadcasting a transaction
 You probably aren't connected, see steps under "No Connections / Not Connected":
-[No Connections](https://github.com/vergecurrency/VERGE/wiki/_new#no-connections--not-connected)
+[No Connections](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#no-connections--not-connected)
 
 # TX Rejected
 Your fee isn't high enough.  Increase the fee in increments of 1 until it goes through.  The fee is calculated loosely by the number of transactions incoming to your wallet.  
