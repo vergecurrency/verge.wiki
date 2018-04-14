@@ -1,6 +1,6 @@
 **This is for the "Tor" electrum only:**  
 [https://github.com/vergecurrency/electrum-xvg-tor/releases](https://github.com/vergecurrency/electrum-xvg-tor/releases)  
-Check the Electrum "clearnet" FAQs & Common Issues page for assistance with the Electrum "Clearnet" Wallet  
+Check the Electrum "clearnet" FAQs & Common Issues page for assistance with the Electrum "Clearnet" Wallet:  
 [Electrum Clearnet FAQ / Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-&-Common-Issues)
 
 ## Index:  
