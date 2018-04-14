@@ -52,8 +52,8 @@ You should strongly consider encrypting with a pass phrase that's DIFFERENT from
 ![](http://www.understudied.com/vergeelectrumpics/5_passphrase.png)
 
 
-# Files/Directories of a Electrum Wallet
-There are 2 main directories of the Electrum Wallet
+# Files/Directories of an Electrum "Clearnet" Wallet
+There are 2 main directories of the Electrum "Clearnet" Wallet
 
    1) The directory where you unzipped the electrum-xvg files
    
