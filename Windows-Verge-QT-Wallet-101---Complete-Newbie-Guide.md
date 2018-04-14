@@ -62,6 +62,9 @@ Type in a pass phrase and DO .. NOT .. FORGET .. IT.  IF YOU LOSE THIS, YOU LOSE
 After encryption, Verge will shut down.  Go ahead and open verge-qt again.
 
 # Testing your passphrase
+
+_**It is absolutely critical that you test your pass phrase out before you send coins to it.**_  If you send coins, and find out later that your passphrase doesn't work because you wrote it down wrong or are copying/pasting incorrect, you are going to be extremely angry.
+
 Go to Settings -> Unlock wallet
 
 ![](http://www.understudied.com/vergeqtpics/11_unlock.png)
