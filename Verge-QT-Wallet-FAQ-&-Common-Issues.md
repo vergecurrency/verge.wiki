@@ -15,7 +15,7 @@ Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for pro
 # How do I upgrade?  
 
 [Release Page](https://github.com/vergecurrency/VERGE/releases)  
-If you want to go straight to the latest release:
+If you want to go straight to the latest release:  
 [Latest Release Page](https://github.com/vergecurrency/VERGE/releases/latest)
 
 There are 2 main directories of the QT Wallet
@@ -49,6 +49,9 @@ There could be a few reasons why , so let's start with:
 You can check your current version by going to Help -> Debug in your current QT wallet  
 
 ![](http://www.understudied.com/vergeqtpics/8_helpdebugconsole.png)  
+
+If you aren't on the latest:  
+[How do I upgrade?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-&-Common-Issues#how-do-i-upgrade)  
 
 2.  If you are on the latest -  while you are on that Debug screen, check and make sure you are fully sync'd:  
 a.  Do you have "connections" ?  
