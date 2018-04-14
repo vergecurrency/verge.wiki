@@ -13,6 +13,7 @@ The file for windows will be labeled as such.  You don't need the sourcecode.zip
 
 The big zip file will be named like: 
 > server1_QT-Wallet_v4.x_Verge-Blockchain_2018-April-12.zip
+
 Go ahead and fire off a download of it since it will take a few minutes.  We'll come back to this later in the guide.
 
 ## Installing:
