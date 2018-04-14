@@ -41,10 +41,10 @@
 ***
 # FAQs & Common Issues
 1.  QT Wallets  
-coming soon... 
+[Verge QT Wallet FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-&-Common-Issues)  
 
 2.  Electrum-XVG Wallets  
 [Electrum XVG FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-&-Common-Issues)  
 
 3.  Electrum-XVG-Tor Wallets  
-[Electrum XVG Tor FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues)
+[Electrum XVG Tor FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues)  
