@@ -42,7 +42,7 @@ Run electrum-xvg.exe.
 # Electrum Seed
 You will be given an 8 or 9 word seed.  Just like it says, it is absolutely CRITICAL that you save this to a safe place.  
 
-![](http://www.understudied.com/vergeelectrumpics/3_seed.png)
+![](http://www.understudied.com/vergeelectrumpics/3_seed2.png)
 
 ![](http://www.understudied.com/vergeelectrumpics/4seed2.png)
 
