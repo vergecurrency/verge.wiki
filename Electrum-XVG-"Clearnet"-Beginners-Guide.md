@@ -20,6 +20,8 @@ Right click on "Raw" and click "Save Link As"
 
 ![](http://www.understudied.com/vergeelectrumpics/1b_networkpy.png)
 
+Just save this file to your downloads folder for now, we will come back to it real soon.
+
 ## Optional:
   None
   
