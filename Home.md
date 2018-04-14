@@ -47,4 +47,4 @@ coming soon...
 [Electrum XVG FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-&-Common-Issues)  
 
 3.  Electrum-XVG-Tor Wallets  
-[https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues)
+[Electrum XVG Tor FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues)
