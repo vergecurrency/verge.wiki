@@ -72,4 +72,4 @@ https://github.com/vergecurrency/electrum-xvg/blob/master/lib/wordlist/
 
 Other things to try:  
 1.  If you exported your private keys, you can import your private keys into your wallet.  
-2.  If you happened to back up the Appdata\Roaming\Electrum-XVG-Tor\Wallet directory on your hard drive, you try could restoring that.  
+2.  If you happened to back up the Appdata\Roaming\Electrum-XVG\Wallet directory on your hard drive, you try could restoring that.  
