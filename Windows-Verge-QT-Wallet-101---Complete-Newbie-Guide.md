@@ -161,4 +161,6 @@ After the wallet loads, you should be very close to full sync, but might need an
 
 After about 10 minutes, you can check Help -> Debug .  Make sure you have Connections and your "Last Block Time" is getting closer to today's date/time.
 
+Pro Tip:  If you ever have issues with the Verge-QT wallet and are posting an issue on a forum, it's always AWESOME if you can include a screenshot of your Help -> Debug -> Information tab.  Us troubleshooters can tell a LOT from just this screenshot:
+
 ![](http://www.understudied.com/vergeqtpics/8_helpdebugconsole.png)
