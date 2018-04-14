@@ -106,7 +106,7 @@ Now we are ready to BACK UP THE WALLET.  Don't be that person who thinks their c
 
 It's good practice to backup the file and give it a date in the filename.  This is so you can have multiple backups.
 
-E V E R Y time you make a transaction, you need to back up your wallet.dat file and give it a new date in the filename (iE XVG_2018_04_14.dat).  Sometimes sending coins will create "Change Addresses" that you won't be aware of unless you are REALLY paying attention.  Take frequent backups, save them to 2 different jump drives, and definitely make backups after EVERY transaction !!!
+E V E R Y time you make a transaction, you need to back up your wallet.dat file and give it a new date in the filename (ie wallet_XVG_2018_04_14.dat).  Sometimes sending coins will create "Change Addresses" that you won't be aware of unless you are REALLY paying attention.  Take frequent backups, save them to 2 different jump drives, and definitely make backups after EVERY transaction !!!
 
 ![](http://www.understudied.com/vergeqtpics/17_backup.png)
 
