@@ -12,10 +12,31 @@ Check the Electrum "clearnet" FAQs & Common Issues page for assistance with the 
 ***
 
 
-# No Connections / Not Connected
-Make sure you have the Tor browser installed and running:  
+# No Connections / Not Connected  
+**Tor is banned in certain countries and even some ISPs.  This wallet requires the Tor browser to be running.**
+
+1.  Make sure you have the Tor browser installed and running:  
 [https://www.torproject.org/download/download](https://www.torproject.org/download/download)
 
+2.  Make sure "Auto Connect" is UNchecked  
+
+![](http://www.understudied.com/vergeelectrumtorpics/4_networksettings.png)  
+
+
+3.  Update your network.py  
+a)  Browse to: https://github.com/vergecurrency/electrum-xvg-tor/blob/master/lib/network.py  
+b)  Right click on the "Raw" button towards the top right of the page, and "Save Link As"  
+
+![](http://www.understudied.com/vergeelectrumtorpics/3_raw_save.png)  
+
+c)  Explore your drive to where you have Electrum-XVG files installed  
+d)  Go into the lib folder  
+e)  Replace the existing network.py with the network.py you downloaded  
+
+![](http://www.understudied.com/vergeelectrumtorpics/2_tor_lib.png)  
+
+
+If you are still having issues -- tinker around with the Network Settings screen.  Try using SSL, select each server individually and CHECK autoconnect / etc.  Be patient and connections will come!
 
 
 # Stuck Broadcasting a transaction
