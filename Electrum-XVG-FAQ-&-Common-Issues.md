@@ -27,7 +27,7 @@ If you don't have them, please follow these steps to update your network.py file
 
 1.  Close down Electrum-XVG
 2.  Go to https://github.com/vergecurrency/electrum-xvg/blob/master/lib/network.py
-3.  Right click on "Raw" and click "Save Link As".  Save anywhere for now or read steps 3-4-5.
+3.  Right click on "Raw" and click "Save Link As".  Save to downloads for now, or read steps 4-5-6 to save directly.
 
 ![](http://www.understudied.com/vergeelectrumpics/1a_networkpy.png)
 
