@@ -27,7 +27,8 @@ IE:  C:\cryptowallets\Verge402\
 ## "Upgrading":
 
 On the flip side, there's nothing to really "uninstall" either if you have older versions.  If this is an "upgrade", just follow the install steps and create a new folder called like:  
-C:\cryptowallets\Verge###\  (where ### = version number)  
+C:\cryptowallets\Verge###\  
+(where ### = version number)  
 and unzip the new files to that directory.
 
 It's perfectly acceptable to have multiple versions on your computer.  **Just don't run the older versions**. There's no real need to keep the older versions after a certain point in time, and older versions eventually stop working outright.
