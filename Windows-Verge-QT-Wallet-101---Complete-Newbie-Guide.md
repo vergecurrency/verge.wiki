@@ -21,7 +21,8 @@ The big zip file will be named like:
 Go ahead and fire off a download of it since it will take a few minutes.  We'll come back to this later in the guide.
 
 ## Installing:
-Verge-QT for Windows isn't really an install as much as it is an "unzip".  Simply create a directory anywhere on your hard drive, and unzip.  It's good practice to call the folder you create the version number.  IE:  C:\cryptowallets\Verge402\
+Verge-QT for Windows isn't really an install as much as it is an "unzip".  Simply create a directory anywhere on your hard drive, and unzip.  It's good practice to call the folder you create the version number.  
+IE:  C:\cryptowallets\Verge402\
 
 ## "Upgrading":
 
