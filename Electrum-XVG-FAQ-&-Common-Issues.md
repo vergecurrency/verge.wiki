@@ -62,10 +62,14 @@ If you made 1 "deposit" of 1,000 XVG, your fee will probably be 1 XVG.
 If you made 1,000 "deposits" of 1 XVG, your fee will need to be a lot higher.
 
 # Seed restore not working
-Unfortunately if you forgot your seed, you are most likely out of luck.  There is literally nothing anyone can do "the servers" to help recover your coins.  
+Unfortunately if you forgot your seed, you are most likely out of luck.  There is literally nothing anyone can do "the servers" to help recover your coins.  Your seed is not stored in a "database" somewhere.
 
 Seeds are 8 or 9 words.  Not to be confused with your "passphrase", which could be any number of words / characters / etc.  
 
 That being said, one thing you can check is the "word list" that is used.  You need to verify all 8 or 9 words you are trying to type in actually exist.  It's possible you wrote it down wrong:
 https://github.com/vergecurrency/electrum-xvg-tor/blob/master/lib/wordlist/
 https://github.com/vergecurrency/electrum-xvg/blob/master/lib/wordlist/
+
+Other things to try:  
+1.  If you exported your private keys, you can import your private keys into your wallet.  
+2.  If you happened to back up the Appdata\Roaming\Electrum-XVG-Tor\Wallet directory on your hard drive, you try could restoring that.  
