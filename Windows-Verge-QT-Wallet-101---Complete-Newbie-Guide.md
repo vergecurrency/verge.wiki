@@ -113,7 +113,7 @@ And before you EVER send coins, make sure you:
    2) Can unlock it with your passphrase
 
 ### Backup
-Now we are ready to BACK UP THE WALLET.  Don't be that person who thinks their computer will never crash.
+Now we are ready to BACK UP THE WALLET.  Don't be that person who thinks their computer hard drive will never crash.  Here's a tip:  **IT WILL**
 
 It's good practice to backup the file and give it a date in the filename.  This is so you can have multiple backups.
 
