@@ -1,7 +1,7 @@
 **This is for the "Tor" electrum only:**  
 [https://github.com/vergecurrency/electrum-xvg-tor/releases](https://github.com/vergecurrency/electrum-xvg-tor/releases)  
 Check the Electrum "clearnet" FAQs & Common Issues page for assistance with the Electrum "Clearnet" Wallet  
-[Electrum Clearnet FAQ / Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues)
+[Electrum Clearnet FAQ / Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-&-Common-Issues)
 
 ## Index:  
 [No Connections / Not Connected](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-%26-Common-Issues#no-connections--not-connected)  
