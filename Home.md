@@ -13,9 +13,9 @@ Coming soon...
 [Linux Building Instructions](https://github.com/vergecurrency/VERGE/blob/master/doc/build-verge-linux.md)
 
 
-## Electrum Wallets
+## Electrum "Clearnet" Wallet
 Coming soon...
 
 
-## Electrum Tor Wallets
+## Electrum Tor Wallet
 Coming soon...
