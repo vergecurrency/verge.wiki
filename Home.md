@@ -11,6 +11,8 @@
 
 [Upgrade Walk-through - YouTube Video by XVGMonk](https://youtu.be/OOv6I7pDNvU)
 
+[Other Mac QT YouTube Videos by XVGMonk](https://www.youtube.com/channel/UC_SrUj8cu9F-OzWuLJ-oldQ/videos)
+
 ### Linux
 [Linux Building Instructions](https://github.com/vergecurrency/VERGE/blob/master/doc/build-verge-linux.md)
 
