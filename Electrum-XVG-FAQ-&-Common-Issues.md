@@ -1,9 +1,9 @@
 
-This is for the "clearnet" "non-tor" electrum only:  
+**This is for the "clearnet" "non-tor" electrum only:**  
 [https://github.com/vergecurrency/electrum-xvg/releases](https://github.com/vergecurrency/electrum-xvg/releases)  
 Check the Electrum Tor FAQs & Common Issues page for assistance with that
 
-Index:   
+## Index:   
 [No Connections / Not Connected](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#no-connections--not-connected)  
 [Stuck Broadcasting a Transaction](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#stuck-broadcasting-a-transaction)  
 [TX Rejected](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#tx-rejected)  
