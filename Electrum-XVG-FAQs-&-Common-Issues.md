@@ -1,0 +1,59 @@
+
+This is for the "clearnet" "non-tor" electrum only:  
+[https://github.com/vergecurrency/electrum-xvg/releases](https://github.com/vergecurrency/electrum-xvg/releases)  
+Check the Electrum Tor FAQs & Common Issues page for assistance with that
+
+Index:   
+[No Connections / Not Connected](https://github.com/vergecurrency/VERGE/wiki/_new#no-connections--not-connected)  
+[Stuck Broadcasting a Transaction](https://github.com/vergecurrency/VERGE/wiki/_new#stuck-broadcasting-a-transaction)  
+[TX Rejected](https://github.com/vergecurrency/VERGE/wiki/_new#tx-rejected)  
+    
+
+***
+
+
+# No Connections / Not Connected
+
+First off, make sure you have the latest servers in your Tools -> Network:
+
+![](http://www.understudied.com/vergeelectrumpics/7_network.png)
+
+You should be seeing at least these 3 servers:  
+1.  e1.verge-electrum.com
+2.  e2.verge-electrum.com
+3.  e3.verge-electrum.com
+
+If you don't have them, please follow these steps to update your network.py file:
+
+1.  Close down Electrum-XVG
+2.  Go to https://github.com/vergecurrency/electrum-xvg/blob/master/lib/network.py
+3.  Right click on "Raw" and click "Save Link As".  Save anywhere for now or read steps 3-4-5.
+
+![](http://www.understudied.com/vergeelectrumpics/1a_networkpy.png)
+
+![](http://www.understudied.com/vergeelectrumpics/1b_networkpy.png)
+
+4.  Explore your drive to where you have Electrum-XVG files installed.
+5.  Go into the _**lib**_ folder
+6.  Replace the existing network.py with the network.py you downloaded.  Either save directly from step 3 or copy from downloads folder
+
+![](http://www.understudied.com/vergeelectrumpics/1c_networkpy_replace.png)
+
+7.  Open electrum XVG
+
+8.  Verify the networks show up
+![](http://www.understudied.com/vergeelectrumpics/7_network.png)
+
+The Electrum servers can get overloaded at certain peak times.
+
+You can tinker around with selecting one of the e1,e2,e3 servers and checking the "auto connect" box to see which one is behaving nicely at that time.
+
+# Stuck Broadcasting a transaction
+You probably aren't connected, see steps under "No Connections / Not Connected":
+[No Connections](https://github.com/vergecurrency/VERGE/wiki/_new#no-connections--not-connected)
+
+# TX Rejected
+Your fee isn't high enough.  Increase the fee in increments of 1 until it goes through.  The fee is calculated loosely by the number of transactions incoming to your wallet.
+IE:  
+If you made 1 "deposit" of 1,000 XVG, your fee will probably be 1 XVG.  
+If you made 1,000 "deposits" of 1 XVG, your fee will need to be a lot higher.
