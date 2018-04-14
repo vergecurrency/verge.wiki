@@ -13,12 +13,57 @@ Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for pro
 ***
 
 # How do I upgrade?  
-working on it
+
+[Release Page](https://github.com/vergecurrency/VERGE/releases)  
+If you want to go straight to the latest release:
+[Latest Release Page](https://github.com/vergecurrency/VERGE/releases/latest)
+
+There are 2 main directories of the QT Wallet
+
+1.  The "install directory"  
+The directory where you put verge-qt.exe and verged.exe.  Can be anywhere you want on your hard drive!  I recommend unzipping the files into a new folder and name it after the version.  
+Example:  
+C:\CryptoWallets\Verge401  
+Then when the next version comes out .. make a new one and unzip the files there:  
+C:\CryptoWallets\Verge402  
+
+2.  The "data directory"  
+The default data directory on Windows is located at:  
+C:\Users\xxYOUxx\AppData\Roaming\Verge  
+*It's a good idea to make a shortcut to this path inside your QT folder
+
+I explained it that because it's key to understanding how QT wallets function.  You can "install" (unzip) the QT Wallet .exe files anywhere to any "install directory" your heart desires.  They will always reference the same "data directory".  The "data directory" is where the "meat" of the application is.  
+
+So upgrading is as simple as unzipping the new files, and running it.  Your new verge-qt.exe will reference the same "data directory" as your old one and keep chugging.
 
 # Syncing is slow / stuck  
-working on it...
+working on it...  
+
 
 
 
 # Funds aren't showing  
-working on it ...
+There could be a few reasons why , so let's start with:
+1.  Are you on the latest release of the wallet?  
+[Latest Release Page](https://github.com/vergecurrency/VERGE/releases/latest)  
+You can check your current version by going to Help -> Debug in your current QT wallet  
+
+![](http://www.understudied.com/vergeqtpics/8_helpdebugconsole.png)  
+
+2.  If you are on the latest -  while you are on that Debug screen, check and make sure you are fully sync'd:  
+a.  Do you have "connections" ?  
+b.  Is the "Last Block Time" about the current day/time ?  
+
+3.  Do you have the right wallet.dat file in the right data directory?  
+Windows Data Directory where your wallet.dat should be: C:\Users\xxYOUxx\AppData\Roaming\Verge  
+Mac Data Directory where your wallet.dat should be: ~/Library/Application Support/VERGE  
+a.  Do you see your address in receiving addresses?  
+b.  If you go to help -> debug -> console , and type _**listaddressgroupings**_ , do you see your address?  
+
+4.  Do the funds show on the blockchain?  
+[Verge BlockChain Explorer](https://www.verge-blockchain.info)  
+search for your address.  Do you see the funds?  Do you see the transaction?  If you don't -- check with the source of the funds (Exchange, friend, wherever the coins are coming from).  At this point if it's not on the Verge BlockChain, it's not going to show up. 
+
+5.  If 1-4 are good, then go to help -> debug -> console , and type _**scanforalltxns**_  
+This process will take about 10-20 minutes to complete  
+
