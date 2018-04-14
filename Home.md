@@ -7,7 +7,9 @@
 [Verge QT - Windows Guide for Newbies](https://github.com/vergecurrency/VERGE/wiki/Windows-Verge-QT-Wallet-101---Complete-Newbie-Guide)
 
 ### Mac
-[Install Walk-through - YouTube Video by XVGMonk](https://youtu.be/OOv6I7pDNvU)
+[Install Walk-through - YouTube Video by XVGMonk](https://www.youtube.com/watch?v=R48e1mp_5qA)
+
+[Upgrade Walk-through - YouTube Video by XVGMonk](https://youtu.be/OOv6I7pDNvU)
 
 ### Linux
 [Linux Building Instructions](https://github.com/vergecurrency/VERGE/blob/master/doc/build-verge-linux.md)
