@@ -8,6 +8,7 @@ Check the Electrum Tor FAQs & Common Issues page for assistance with the Electru
 [No Connections / Not Connected](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#no-connections--not-connected)  
 [Stuck Broadcasting a Transaction](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#stuck-broadcasting-a-transaction)  
 [TX Rejected](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#tx-rejected)  
+[Seed restore not working](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-%26-Common-Issues#Seed-restore-not-working)
 
 
 ***
@@ -59,3 +60,12 @@ Your fee isn't high enough.  Increase the fee in increments of 1 until it goes t
 Example:  
 If you made 1 "deposit" of 1,000 XVG, your fee will probably be 1 XVG.  
 If you made 1,000 "deposits" of 1 XVG, your fee will need to be a lot higher.
+
+# Seed restore not working
+Unfortunately if you forgot your seed, you are most likely out of luck.  There is literally nothing anyone can do "the servers" to help recover your coins.  
+
+Seeds are 8 or 9 words.  Not to be confused with your "passphrase", which could be any number of words / characters / etc.  
+
+That being said, one thing you can check is the "word list" that is used.  You need to verify all 8 or 9 words you are trying to type in actually exist.  It's possible you wrote it down wrong:
+https://github.com/vergecurrency/electrum-xvg-tor/blob/master/lib/wordlist/
+https://github.com/vergecurrency/electrum-xvg/blob/master/lib/wordlist/
