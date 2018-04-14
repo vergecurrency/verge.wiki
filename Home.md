@@ -4,6 +4,9 @@
 3.  [FAQs / Common Issues](https://github.com/vergecurrency/VERGE/wiki/Home/wiki#faqs--common-issues)
 
 
+***
+
+
 # Wallets
 
 ## QT Wallets
