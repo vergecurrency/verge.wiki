@@ -6,6 +6,10 @@ https://github.com/vergecurrency/VERGE/releases
 
 The file for windows will be labeled as such.  You don't need the sourcecode.zip.  In this example, you only need the release_windows.zip
 
+You will never need any prior versions of the QT wallet.  Always go right for the latest.  You can even use this link to take you right to the latest:  
+https://github.com/vergecurrency/VERGE/releases/latest
+
+
 ![](http://www.understudied.com/vergeqtpics/0_download.png)
 
 ### Optional but you really want this:
@@ -29,17 +33,13 @@ The first time you run it -- it should open pretty quick:
 ## Files/Directories of a QT Wallet
 There are 2 main directories of the QT Wallet
 
-   1) The directory where you put verge-qt.exe and verged.exe
-   
-      Can be anywhere you want !
+   1) The directory where you put verge-qt.exe and verged.exe     
+      _Can be anywhere you want !_
 
-   2) The "data directory"
-   
-   The default data directory on Windows is located at:
-   
-   C:\Users\xxYOUxx\AppData\Roaming\Verge
-   
-   *It's a good idea to make a shortcut to this path inside your QT folder
+   2) The "data directory"     
+      The default data directory on Windows is located at:     
+      C:\Users\xxYOUxx\AppData\Roaming\Verge     
+      _*It's a good idea to make a shortcut to this path inside your QT folder_
 
 ![](http://www.understudied.com/vergeqtpics/5_appdata_folder.png)
 
@@ -80,8 +80,7 @@ Now lock it
 ![](http://www.understudied.com/vergeqtpics/14_lockit.png)
 
 If you are good, skip to the next section.  If you want to double check your passphrase is good (you should want to), go to Help -> Debug -> Console
-type:
-
+type:  
 walletpassphrase 'YOUR PASS PHRASE HERE BETWEEN SINGLE QUOTES' 600
 
 make sure you use single quotes.  The 600 means your wallet will be unlocked for 600 seconds.
@@ -132,8 +131,7 @@ E V E R Y time you make a transaction, you need to back up your wallet.dat file 
 
 Back up top in the download section, I said that downloading the "bootstrap" was optional.  This is where it comes in.
 
-You have 2 options:
-
+You have 2 options:  
 	1)  Sync from scratch -- nothing wrong with this.  It may take a couple days.
 
 ![](http://www.understudied.com/vergeqtpics/6_syncingfromscratch.png)
