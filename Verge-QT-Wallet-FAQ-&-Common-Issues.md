@@ -11,9 +11,9 @@ Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for pro
 
 
 # Syncing is slow / stuck
-Make sure you have the Tor browser installed and running:  
-[https://www.torproject.org/download/download](https://www.torproject.org/download/download)
+working on it...
 
 
 
 # Funds aren't showing
+working on it ...
