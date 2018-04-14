@@ -1,3 +1,9 @@
+Index:  
+1.  [QT Wallets](https://github.com/vergecurrency/VERGE/wiki/Home/_edit#qt-wallets)  
+2.  [Electrum Wallets](https://github.com/vergecurrency/VERGE/wiki/Home/_edit#electrum-wallets)
+3.  [FAQs / Common Issues](https://github.com/vergecurrency/VERGE/wiki/Home/_edit#faqs--common-issues)
+
+
 # Wallets
 
 ## QT Wallets
@@ -16,7 +22,9 @@
 ### Linux
 [Linux Building Instructions](https://github.com/vergecurrency/VERGE/blob/master/doc/build-verge-linux.md)
 
----------------------------------
+
+***
+
 
 ## Electrum Wallets
 
@@ -25,3 +33,14 @@
 
 ### Electrum-XVG Tor Wallet
 [Electrum XVG Tor Beginner's Guide](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-Beginner's-Guide)
+
+
+***
+# FAQs & Common Issues
+1.  QT Wallets  
+coming soon... 
+
+2.  Electrum-XVG Wallets  
+[Electrum XVG FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-&-Common-Issues)  
+
+3.  Electrum-XVG-Tor Wallets  
