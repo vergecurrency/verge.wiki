@@ -1,7 +1,7 @@
 ## Index:  
 1.  [QT Wallets](Home/wiki#qt-wallets)  
-2.  [Electrum Wallets](https://github.com/vergecurrency/VERGE/wiki/Home/wiki#electrum-wallets)
-3.  [FAQs / Common Issues](https://github.com/vergecurrency/VERGE/wiki/Home/wiki#faqs--common-issues)
+2.  [Electrum Wallets](Home/wiki#electrum-wallets)
+3.  [FAQs / Common Issues](Home/wiki#faqs--common-issues)
 
 
 ***
