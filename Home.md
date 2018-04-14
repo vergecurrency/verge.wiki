@@ -1,5 +1,5 @@
 ## Index:  
-1.  [QT Wallets](Home/wiki#qt-wallets)  
+1.  [QT Wallets](wiki/Home/wiki#qt-wallets)  
 2.  [Electrum Wallets](Home/wiki#electrum-wallets)
 3.  [FAQs / Common Issues](Home/wiki#faqs--common-issues)
 
