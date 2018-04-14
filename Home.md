@@ -12,10 +12,12 @@
 ### Linux
 [Linux Building Instructions](https://github.com/vergecurrency/VERGE/blob/master/doc/build-verge-linux.md)
 
+---------------------------------
 
-## Electrum-XVG "Clearnet" Wallet
+## Electrum Wallets
+
+### Electrum-XVG "Clearnet" Wallet
 [Electrum XVG "Clearnet" Beginner's Guide](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-%22Clearnet%22-Beginners-Guide)
 
-
-## Electrum-XVG Tor Wallet
+### Electrum-XVG Tor Wallet
 [Electrum XVG Tor Beginner's Guide](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-Beginner's-Guide)
