@@ -24,7 +24,9 @@ Check the Electrum "clearnet" FAQs & Common Issues page for assistance with the 
 
 ![](http://www.understudied.com/vergeelectrumtorpics/4_networksettings.png)  
 
-
+  
+Step 3 is optional if steps 1 and 2 didn't help !  
+  
 3.  Update your network.py  
 a)  Browse to: https://github.com/vergecurrency/electrum-xvg-tor/blob/master/lib/network.py  
 b)  Right click on the "Raw" button towards the top right of the page, and "Save Link As"  
