@@ -96,16 +96,16 @@ a.  Browse over to where the verge-qt.exe is
 b.  Right click on Verge-qt.exe and go to "Create Shortcut"  
 c.  Right click on the new shortcut that was created and go to Properties  
 
-![](http://www.understudied.com/vergeqthowto/ts_resync1.png)  
+![](http://www.understudied.com/vergeqthowto/ts_resync4.png)  
 
 d.  Add -rescan at the END , after the double quotes.  put 1 space after the last double quotes.  IE:  " -rescan  
 
-![](http://www.understudied.com/vergeqthowto/ts_resync2.png)  
+![](http://www.understudied.com/vergeqthowto/ts_resync5.png)  
 
 
 Make sure you name the shortcut to something recognizable  
 
-![](http://www.understudied.com/vergeqthowto/ts_resync3.png)  
+![](http://www.understudied.com/vergeqthowto/ts_resync6.png)  
 
 d.  Click "OK" or Apply"  
 e.  Run your new shortcut  
