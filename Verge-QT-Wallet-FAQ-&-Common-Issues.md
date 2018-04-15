@@ -35,7 +35,10 @@ C:\Users\xxYOUxx\AppData\Roaming\Verge
 
 I explained that first because it's key to understanding how simple the QT wallet actually is.  You can "install" (unzip) the QT Wallet .exe files anywhere to any "install directory" your heart desires.  They will always reference the same "data directory".  The "data directory" is where the "meat" of the application is.  This is where your wallet.dat is, your peers.dat, and the blockchain.  
 
-So upgrading is as simple as unzipping the new files, and running it.  Your new verge-qt.exe will reference the same "data directory" as your old one and keep chugging.
+So upgrading is as simple as unzipping the new files, and running it.  Your new verge-qt.exe will reference the same "data directory" as your old one and keep chugging.  
+
+***
+
 
 # Syncing is slow / stuck / will take forever  
   
@@ -53,6 +56,9 @@ If you are, try downloading and unzipping the latest bootstrap zip file from:
 
 Follow the instructions at:  
 [https://verge-blockchain.com/howto](https://verge-blockchain.com/howto)  
+
+
+***
 
 
 # Funds aren't showing  
@@ -85,7 +91,11 @@ search for your address.  Do you see the funds?  Do you see the transaction?  If
 5.  If 1-4 are good, then go to help -> debug -> console , and type _**scanforalltxns**_  
 This process will take about 10-20 minutes to complete.
 
-If you are still having issues after this, you may need to post on a forum somewhere or a chat group for further assistance.  Let them know you have tried all the steps on this Wiki!
+If you are still having issues after this, you may need to post on a forum somewhere or a chat group for further assistance.  Let them know you have tried all the steps on this Wiki!  
+
+
+***
+
 
 # QT Wallet won't open  
 1.  Try temporarily disabling anti virus to see if that's the issue.  Anti Virus programs falsely label QT Wallets as "potentials".
