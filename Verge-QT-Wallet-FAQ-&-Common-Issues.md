@@ -5,7 +5,8 @@ Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for pro
 ## Index:  
 [How do I upgrade?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#how-do-i-upgrade)  
 [Syncing stuck / taking forever](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#syncing-is-slow--stuck--will-take-forever)  
-[Funds aren't showing in wallet](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#funds-arent-showing)
+[Funds aren't showing in wallet](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#funds-arent-showing)  
+[QT Wallet not opening at all](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#qt-wallet-wont-open)  
 
 
 
@@ -82,5 +83,18 @@ b.  If you go to help -> debug -> console , and type _**listaddressgroupings**_ 
 search for your address.  Do you see the funds?  Do you see the transaction?  If you don't -- check with the source of the funds (Exchange, friend, wherever the coins are coming from).  At this point if it's not on the Verge BlockChain, it's not going to show up. 
 
 5.  If 1-4 are good, then go to help -> debug -> console , and type _**scanforalltxns**_  
-This process will take about 10-20 minutes to complete  
+This process will take about 10-20 minutes to complete.
 
+If you are still having issues after this, you may need to post on a forum somewhere or a chat group for further assistance.  Let them know you have tried all the steps on this Wiki!
+
+# QT Wallet won't open  
+1.  Try temporarily disabling anti virus to see if that's the issue.  Anti Virus programs falsely label QT Wallets as "potentials".
+2.  Try renaming the data directory to something else.
+a.  For Windows:  rename the Verge folder here C:\Users\xxYOUxx\AppData\Roaming\Verge to Verge_OLD , and re-launch verge-qt.  
+If this works now -- close down Verge-QT.  You will need to copy your wallet.dat from Verge_OLD to the new C:\Users\xxYOUxx\AppData\Roaming\Verge  
+
+Then you will want to download the latest bootstrap so you don't have to sync from scratch:  
+[https://verge-blockchain.com/](https://verge-blockchain.com/)  
+
+Follow the instructions at:  
+[https://verge-blockchain.com/howto](https://verge-blockchain.com/howto)  
