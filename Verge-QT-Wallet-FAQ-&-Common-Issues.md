@@ -110,7 +110,7 @@ If you aren't on the latest:
 
 If you are on the latest:  
 1.  Try temporarily disabling anti virus to see if that's the issue.  Anti Virus programs falsely label QT Wallets as "potentials".
-2.  Try renaming the data directory to something else.
+2.  Try renaming the data directory to something else.  
 a.  For Windows:  rename the Verge folder here C:\Users\xxYOUxx\AppData\Roaming\Verge to Verge_OLD , and re-launch verge-qt.  
 If this works now -- close down Verge-QT.  You will need to copy your wallet.dat from Verge_OLD to the new C:\Users\xxYOUxx\AppData\Roaming\Verge  
 
