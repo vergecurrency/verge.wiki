@@ -15,10 +15,12 @@
 
 [Verge QT Wallet - Windows Guide for Beginners](https://github.com/vergecurrency/VERGE/wiki/Windows-Verge-QT-Wallet-Beginner's-Guide)
 
-### Mac
-[Install Walk-through - YouTube Video by XVGMonk](https://www.youtube.com/watch?v=R48e1mp_5qA)
+[Upgrading Verge QT Wallet - Windows](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#how-do-i-upgrade)  
 
-[Upgrade Walk-through - YouTube Video by XVGMonk](https://youtu.be/OOv6I7pDNvU)
+### Mac
+[Install Walk-through - YouTube Video by XVGMonk](https://www.youtube.com/watch?v=R48e1mp_5qA)  
+
+[Upgrade Walk-through - YouTube Video by XVGMonk](https://youtu.be/OOv6I7pDNvU)  
 
 [Other Mac QT YouTube Videos by XVGMonk](https://www.youtube.com/channel/UC_SrUj8cu9F-OzWuLJ-oldQ/videos)
 
