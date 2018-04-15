@@ -32,7 +32,7 @@ The default data directory on Windows is located at:
 C:\Users\xxYOUxx\AppData\Roaming\Verge  
 *It's a good idea to make a shortcut to this path inside your QT folder
 
-I explained it that way because it's key to understanding how QT wallets function.  You can "install" (unzip) the QT Wallet .exe files anywhere to any "install directory" your heart desires.  They will always reference the same "data directory".  The "data directory" is where the "meat" of the application is.  This is where your wallet.dat is, your peers.dat, and the blockchain.  
+I explained that first because it's key to understanding how simple the QT wallet actually is.  You can "install" (unzip) the QT Wallet .exe files anywhere to any "install directory" your heart desires.  They will always reference the same "data directory".  The "data directory" is where the "meat" of the application is.  This is where your wallet.dat is, your peers.dat, and the blockchain.  
 
 So upgrading is as simple as unzipping the new files, and running it.  Your new verge-qt.exe will reference the same "data directory" as your old one and keep chugging.
 
