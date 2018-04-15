@@ -92,8 +92,8 @@ search for your address.  Do you see the funds?  Do you see the transaction?  If
 This process will take about 10-20 minutes to complete.
 
 6.  Running Verge-QT with the -resync option  
-a.  Browse over to where the verge-qt.exe is
-b.  Right click and go to "Create Shortcut"
+a.  Browse over to where the verge-qt.exe is  
+b.  Right click and go to "Create Shortcut"  
 c.  Add -resync at the END , after the double quotes.  put 1 space after the last double quotes.  IE:  " -resync  
 
 ![](http://www.understudied.com/vergeqthowto/ts_resync1.png)  
