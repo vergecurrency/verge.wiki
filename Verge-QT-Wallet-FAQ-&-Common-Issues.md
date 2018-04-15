@@ -93,14 +93,19 @@ This process will take about 10-20 minutes to complete.
 
 6.  Running Verge-QT with the -rescan option  
 a.  Browse over to where the verge-qt.exe is  
-b.  Right click and go to "Create Shortcut"  
-c.  Add -rescan at the END , after the double quotes.  put 1 space after the last double quotes.  IE:  " -rescan  
+b.  Right click on Verge-qt.exe and go to "Create Shortcut"  
+c.  Right click on the new shortcut that was created and go to Properties  
 
+![](http://www.understudied.com/vergeqthowto/ts_resync1.png)  
+
+d.  Add -rescan at the END , after the double quotes.  put 1 space after the last double quotes.  IE:  " -rescan  
+
+![](http://www.understudied.com/vergeqthowto/ts_resync2.png)  
 
 
 Make sure you name the shortcut to something recognizable  
 
-
+![](http://www.understudied.com/vergeqthowto/ts_resync3.png)  
 
 d.  Click "OK" or Apply"  
 e.  Run your new shortcut  
