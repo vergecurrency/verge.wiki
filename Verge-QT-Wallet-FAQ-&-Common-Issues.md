@@ -14,9 +14,9 @@ Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for pro
 
 # How do I upgrade?  
 
-[Release Page](https://github.com/vergecurrency/VERGE/releases)  
+[Verge QT Releases Page](https://github.com/vergecurrency/VERGE/releases)  
 If you want to go straight to the latest release:  
-[Latest Release Page](https://github.com/vergecurrency/VERGE/releases/latest)
+[Verge QT Latest Release Page](https://github.com/vergecurrency/VERGE/releases/latest)
 
 There are 2 main directories of the QT Wallet
 
@@ -36,10 +36,13 @@ I explained it that because it's key to understanding how QT wallets function.  
 
 So upgrading is as simple as unzipping the new files, and running it.  Your new verge-qt.exe will reference the same "data directory" as your old one and keep chugging.
 
-# Syncing is slow / stuck  
-working on it...  
+# Syncing is slow / stuck / will take forever
 
+Downloading the latest bootstrap zip file from:  
+[https://verge-blockchain.com/](https://verge-blockchain.com/)  
 
+Follow the instructions at:  
+[https://verge-blockchain.com/howto](https://verge-blockchain.com/howto)  
 
 
 # Funds aren't showing  
@@ -56,6 +59,8 @@ If you aren't on the latest:
 2.  If you are on the latest -  while you are on that Debug screen, check and make sure you are fully sync'd:  
 a.  Do you have "connections" ?  
 b.  Is the "Last Block Time" about the current day/time ?  
+
+If the answer to both of those is "no", you are likely having Tor connection problems.  Are you in a country that blocks Tor?  Does your firewall block Tor?  Do you have Tor running elsewhere?
 
 3.  Do you have the right wallet.dat file in the right data directory?  
 Windows Data Directory where your wallet.dat should be: C:\Users\xxYOUxx\AppData\Roaming\Verge  
