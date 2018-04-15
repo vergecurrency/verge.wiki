@@ -36,9 +36,18 @@ I explained it that way because it's key to understanding how QT wallets functio
 
 So upgrading is as simple as unzipping the new files, and running it.  Your new verge-qt.exe will reference the same "data directory" as your old one and keep chugging.
 
-# Syncing is slow / stuck / will take forever
+# Syncing is slow / stuck / will take forever  
+  
+Are you on the latest release of the wallet?  
+[Latest Release Page](https://github.com/vergecurrency/VERGE/releases/latest)  
+You can check your current version by going to Help -> Debug in your current QT wallet:  
 
-Downloading the latest bootstrap zip file from:  
+![](http://www.understudied.com/vergeqtpics/8_helpdebugconsole.png)  
+
+If you aren't on the latest:  
+[How do I upgrade?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-&-Common-Issues#how-do-i-upgrade)  
+
+If you are, try downloading and unzipping the latest bootstrap zip file from:  
 [https://verge-blockchain.com/](https://verge-blockchain.com/)  
 
 Follow the instructions at:  
