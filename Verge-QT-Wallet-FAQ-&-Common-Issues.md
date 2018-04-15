@@ -98,6 +98,17 @@ If you are still having issues after this, you may need to post on a forum somew
 
 
 # QT Wallet won't open  
+
+Are you on the latest release of the wallet?  
+[Latest Release Page](https://github.com/vergecurrency/VERGE/releases/latest)  
+You can check your current version by going to Help -> Debug in your current QT wallet:  
+
+![](http://www.understudied.com/vergeqtpics/8_helpdebugconsole.png)  
+
+If you aren't on the latest:  
+[How do I upgrade?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-&-Common-Issues#how-do-i-upgrade)  
+
+If you are on the latest:  
 1.  Try temporarily disabling anti virus to see if that's the issue.  Anti Virus programs falsely label QT Wallets as "potentials".
 2.  Try renaming the data directory to something else.
 a.  For Windows:  rename the Verge folder here C:\Users\xxYOUxx\AppData\Roaming\Verge to Verge_OLD , and re-launch verge-qt.  
