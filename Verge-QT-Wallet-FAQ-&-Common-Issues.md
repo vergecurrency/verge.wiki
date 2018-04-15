@@ -91,6 +91,22 @@ search for your address.  Do you see the funds?  Do you see the transaction?  If
 5.  If 1-4 are good, then go to help -> debug -> console , and type _**scanforalltxns**_  
 This process will take about 10-20 minutes to complete.
 
+6.  Running Verge-QT with the -resync option  
+a.  Browse over to where the verge-qt.exe is
+b.  Right click and go to "Create Shortcut"
+c.  Add -resync at the END , after the double quotes.  put 1 space after the last double quotes.  IE:  " -resync  
+
+![](http://www.understudied.com/vergeqthowto/ts_resync1.png)  
+
+Make sure you name the shortcut to something recognizable  
+
+![](http://www.understudied.com/vergeqthowto/ts_resync2.png)  
+
+d.  Click "OK" or Apply"  
+e.  Run your new shortcut  
+f.  This will take a while, so make sure you either delete the shortcut, or name it something so you don't accidentally click on it next time :)  
+
+
 If you are still having issues after this, you may need to post on a forum somewhere or a chat group for further assistance.  Let them know you have tried all the steps on this Wiki!  
 
 
