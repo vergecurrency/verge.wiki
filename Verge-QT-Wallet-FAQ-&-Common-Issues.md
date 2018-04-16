@@ -84,7 +84,7 @@ If the answer to both of those is "no", you are likely having Tor connection pro
 Windows Data Directory where your wallet.dat should be: C:\Users\xxYOUxx\AppData\Roaming\Verge  
 Mac Data Directory where your wallet.dat should be: ~/Library/Application Support/VERGE  
 a.  Do you see your address in receiving addresses?  
-b.  If you go to help -> debug -> console , and type _**listaddressgroupings**_ , do you see your address?  
+b.  If you go to help -> debug -> console , and type _**listaddressgroupings**_ and/or _**listaccounts**_, do you see your address?  
 
 4.  Do the funds show on the blockchain?  
 [Verge BlockChain Explorer](https://www.verge-blockchain.info)  
