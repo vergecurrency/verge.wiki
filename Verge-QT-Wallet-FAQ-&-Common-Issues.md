@@ -7,6 +7,7 @@ Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for pro
 [Syncing stuck / taking forever](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#syncing-is-slow--stuck--will-take-forever)  
 [Funds aren't showing in wallet](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#funds-arent-showing)  
 [QT Wallet not opening at all](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#qt-wallet-wont-open)  
+[How do I import a private key?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#import-private-key)    
 
 
 
@@ -142,3 +143,30 @@ Then you will want to download the latest bootstrap so you don't have to sync fr
 
 Follow the instructions at:  
 [https://verge-blockchain.com/howto](https://verge-blockchain.com/howto)  
+
+
+***
+
+# Import Private Key  
+
+1)  Make sure you are fully sync'd.  See steps above for "how to sync faster" if you are having trouble with that.  
+2)  Go to Help -> Debug -> Console  
+3)  If your wallet is encrypted -- you will need to unlock it -- IN THE CONSOLE  
+a)  type _**walletlock**_ just to check it's locked  
+b)  type _**walletpassphrase 'your pass phrase in between single quotes' 600**_  
+your wallet is now unlocked for 600 seconds  
+4)  Type:  
+importprivkey _**XXYYZZ**_  importA  
+(where _**XXYYZZ**_ is your private key, and importA is a label you want to call it.  You can label it importA and change it later, so make something up, just not your private key)  
+5)  The process can take anywhere from 10-30 minutes to finish, maybe longer.  Just be patient and let it complete or your wallet may become corrupt (not a big deal, can always create a new wallet).  
+
+![](http://www.understudied.com/vergeqthowto/ts_importprivkey1.png)  
+
+### Tips and Tricks with Importing Private Key:  
+The address will show up in your "Receiving Addresses" now.  However -- if you had an address in there with the same label ((no label) is a label), it may be stuck in a sort of limbo.  
+To get around it -- 2 options:  
+Option A)  Give labels to things that have (no label).  
+Go back to debug -> console, and run the same importprivkey command you ran on step 4 above.  You will get an error, but if you go back to receiving addresses, you will see the address imported.
+
+Option B)  Go back to debug -> console, and run the same importprivkey command you ran on step 4 above, but change the label to something else.  You will get an error, but if you go back to receiving addresses, you will see the address imported.  
+
