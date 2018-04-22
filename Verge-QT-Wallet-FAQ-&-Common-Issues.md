@@ -105,10 +105,10 @@ b.  If you go to help -> debug -> console , and type _**listaddressgroupings**_ 
 
 4.  Do the funds show on the blockchain?  
 [Verge BlockChain Explorer](https://www.verge-blockchain.info)  
-search for your address.  Do you see the funds?  Do you see the transaction?  If you don't -- check with the source of the funds (Exchange, friend, wherever the coins are coming from).  At this point if it's not on the Verge BlockChain, it's not going to show up. 
+search for your address.  Do you see the funds?  Do you see the transaction?  If you don't -- check with the source of the funds (Exchange, friend, wherever the coins are coming from).  (Stealth aside)  If you can't find the transaction on the Verge BlockChain, the transaction didn't even really happen yet.  
 
 5.  If 1-4 are good, then go to help -> debug -> console , and type _**scanforalltxns**_  
-This process will take about 10-20 minutes to complete.
+This process will take about 10-20 minutes to complete.  
 
 6.  Running Verge-QT with the -rescan option  
 a.  Browse over to where the verge-qt.exe is  
