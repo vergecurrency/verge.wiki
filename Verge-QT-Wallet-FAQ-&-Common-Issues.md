@@ -30,8 +30,8 @@ Then when the next version comes out .. make a new one and unzip the files there
 C:\CryptoWallets\Verge402  
 
 2.  The "data directory"  
-The default data directory on **Windows **is located at C:\Users\xxYOUxx\AppData\Roaming\Verge  
-The default data directory on **Mac **is located at Library/Application Support/VERGE  
+The default data directory on **Windows** is located at C:\Users\xxYOUxx\AppData\Roaming\Verge  
+The default data directory on **Mac** is located at Library/Application Support/VERGE  
 *It's a good idea to make a shortcut to this path inside your QT folder  
 
 I explained that first because it's key to understanding how simple the QT wallet actually is.  You can "install" (unzip) the QT Wallet .exe files anywhere to any "install directory" your heart desires.  They will always reference the same "data directory".  The "data directory" is where the "meat" of the application is.  This is where your wallet.dat is, your peers.dat, and the blockchain.  
