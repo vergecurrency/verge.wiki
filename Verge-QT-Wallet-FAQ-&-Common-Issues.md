@@ -49,7 +49,11 @@ You can check your current version by going to Help -> Debug in your current QT 
 
 ![](http://www.understudied.com/vergeqtpics/8_helpdebugconsole.png)  
 
-Keep an eye on the "Connections" and "Last Block Time" on that screenshot.  If you have 0 connections, you aren't really connected and syncing.  If your "last block time" isn't todays date/time, you aren't fully sync'd.  
+Keep an eye on the "Connections" and "Last Block Time" on that screenshot.  
+
+If you have 0 connections, you aren't really connected and syncing.  Tor is built-in to the QT Wallets.  It's possible your country or ISP is blocking Tor.  If you live in a country that blocks Tor, your option is to use bridges.  
+
+If your "last block time" isn't today's date/time, you aren't fully sync'd!
 
 If you aren't on the latest:  
 [How do I upgrade?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-&-Common-Issues#how-do-i-upgrade)  
