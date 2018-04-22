@@ -32,7 +32,8 @@ C:\CryptoWallets\Verge402
 2.  The "data directory"  
 The default data directory on **Windows** is located at C:\Users\xxYOUxx\AppData\Roaming\Verge  
 The default data directory on **Mac** is located at Library/Application Support/VERGE  
-*It's a good idea to make a shortcut to this path inside your QT folder  
+
+*It's a good idea to make a shortcut to this path to get to it easier in the future.    
 
 I explained that first because it's key to understanding how simple the QT wallet actually is.  You can "install" (unzip) the QT Wallet .exe files anywhere to any "install directory" your heart desires.  They will always reference the same "data directory".  The "data directory" is where the "meat" of the application is.  This is where your wallet.dat is, your peers.dat, and the blockchain.  
 
@@ -51,9 +52,9 @@ You can check your current version by going to Help -> Debug in your current QT 
 
 Keep an eye on the "Connections" and "Last Block Time" on that screenshot.  
 
-If you have 0 connections, you aren't really connected and syncing.  Tor is built-in to the QT Wallets.  It's possible your country or ISP is blocking Tor.  If you live in a country that blocks Tor, your option is to use bridges.  
+If you have 0 connections, you aren't really connected and syncing.  Keep in mind that Tor is built-in to the QT Wallets.  It's possible your country or ISP is blocking Tor.  If you live in a country that blocks Tor, your option is to use bridges.  
 
-If your "last block time" isn't today's date/time, you aren't fully sync'd!
+If your "last block time" isn't today's date/time, you aren't fully sync'd!  
 
 If you aren't on the latest:  
 [How do I upgrade?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-&-Common-Issues#how-do-i-upgrade)  
