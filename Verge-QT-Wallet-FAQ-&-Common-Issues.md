@@ -30,8 +30,10 @@ Then when the next version comes out .. make a new one and unzip the files there
 C:\CryptoWallets\Verge402  
 
 2.  The "data directory"  
-The default data directory on **Windows** is located at C:\Users\xxYOUxx\AppData\Roaming\Verge  
-The default data directory on **Mac** is located at Library/Application Support/VERGE  
+The default data directory on **Windows** is located at:  
+C:\Users\xxYOUxx\AppData\Roaming\Verge  
+The default data directory on **Mac** is located at:  
+Library/Application Support/VERGE  
 
 *It's a good idea to make a shortcut to this path to get to it easier in the future.    
 
