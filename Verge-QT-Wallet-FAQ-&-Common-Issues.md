@@ -66,10 +66,10 @@ If you are, try downloading and unzipping the latest bootstrap zip file from:
 
 ### Quick Easy Bootstrap Install Instructions:  
 **Windows**  
-extract the zip file to c:\users\YOU\AppData\Roaming\VERGE.  Overwrite/replace all files/folders it asks.  
+_**extract the contents**_ of zip file to c:\users\YOU\AppData\Roaming\VERGE.  Overwrite/replace all files/folders it asks.  Don't just copy the zip file to the directory.  You need to extract the contents and replace what you have currently on your hard drive.
 
 **Mac**  
-extract the zip file to Library/Application Support/VERGE.  Overwrite/replace all files/folders it asks.  
+_**extract the contents**_ of zip file to Library/Application Support/VERGE.  Overwrite/replace all files/folders it asks.  Don't just copy the zip file to the directory.  You need to extract the contents and replace what you have currently on your hard drive.
 (Open Finder and navigate to your Library Folder. This map is a hidden map so you must press the commend SHIFT – COMMAND – L at once at your keyboard to open the Library folder.)  
 
 Full bootstrap install guides:  
