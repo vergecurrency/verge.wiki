@@ -7,8 +7,8 @@ Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for pro
 [Syncing stuck / taking forever](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#syncing-is-slow--stuck--will-take-forever)  
 [Funds aren't showing in wallet](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#funds-arent-showing)  
 [QT Wallet not opening at all](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#qt-wallet-wont-open)  
-[How do I import a private key?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#import-private-key)    
-
+[How do I import a private key?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#import-private-key)  
+[Use Tor Bridges for country/ISP Blocking Tor](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#tor-blocked-by-countryisp)  
 
 
 
@@ -186,3 +186,24 @@ Go back to debug -> console, and run the same importprivkey command you ran on s
 
 Option B)  Go back to debug -> console, and run the same importprivkey command you ran on step 4 above, but change the label to something else.  You will get an error, but if you go back to receiving addresses, you will see the address imported.  
 
+
+***
+
+# Tor blocked by Country/ISP  
+
+Step 1) close down verge-qt if running  
+Step 2) Create a file called torrc and put it in C:\Users\YOU\AppData\Roaming\VERGE\Tor  
+Step 3) Find bridges to use, I used https://bridges.torproject.org/options , it will give you 3 like this:  
+
+`95.105.66.10:9001 906A80FFA1558653CCDD18EF2B2B4B4FB2FC12C8`  
+`46.50.174.182:555 7EA650C7CD20527DBC5BA39E0EFECB9CC6FB561C`  
+`104.131.154.63:8443 B4AB17DADC1867D61F598658554A4DBEDFCD1548`    
+
+Step 4) edit torrc in notepad or something similar and put in the 3 lines from step 3. Add the words "Bridge" and "obfs4" just like below, and don't forget UseBridges 1.  Your torrc should be 4 lines and look like this:  
+
+`Bridge obfs4 95.105.66.10:9001 906A80FFA1558653CCDD18EF2B2B4B4FB2FC12C8`  
+`Bridge obfs4 46.50.174.182:555 7EA650C7CD20527DBC5BA39E0EFECB9CC6FB561C`  
+`Bridge obfs4 104.131.154.63:8443 B4AB17DADC1867D61F598658554A4DBEDFCD1548`  
+`UseBridges 1`   
+
+Step 5) Run Verge-QT  
