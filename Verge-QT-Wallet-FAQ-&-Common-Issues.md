@@ -8,7 +8,7 @@ Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for pro
 [Funds aren't showing in wallet](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#funds-arent-showing)  
 [QT Wallet not opening at all](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#qt-wallet-wont-open)  
 [How do I import a private key?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#import-private-key)  
-[Use Tor Bridges for country/ISP Blocking Tor](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#tor-blocked-by-countryisp)  
+[Use Tor Bridges for Country/ISP Blocking Tor](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#tor-blocked-by-countryisp)  
 
 
 
