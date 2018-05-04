@@ -194,7 +194,7 @@ Option B)  Go back to debug -> console, and run the same importprivkey command y
 ### If your country or ISP blocks Tor, please understand that these steps will teach you how to 'get around' the firewalls.  These steps will allow your QT client to function using the Tor network, which ultimately means you will be breaking some rules.  
 
 Step 1) close down verge-qt if running  
-Step 2) Create a file called torrc and put it in C:\Users\YOU\AppData\Roaming\VERGE\Tor  
+Step 2) Create a file called torrc and put it in C:\Users\YOU\AppData\Roaming\VERGE\Tor.  For Mac, the directory to use ~/Library/Application Support/VERGE/Tor/  
 Step 3) Find bridges to use, I used https://bridges.torproject.org/options , it will give you 3 like this:  
 
 `95.105.66.10:9001 906A80FFA1558653CCDD18EF2B2B4B4FB2FC12C8`  
