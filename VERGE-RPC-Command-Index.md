@@ -78,8 +78,6 @@
 # Wallet RPCs
 
 - ```AbandonTransaction``` *marks an in-wallet transaction and all its in-wallet descendants as abandoned. This allows their inputs to be respent.*
-- ```AddWitnessAddress``` *adds a witness address for a script (with pubkey or redeemscript known).*
-- ```AddMultiSigAddress``` *adds a P2SH multisig address to the wallet.*
 - ```BackupWallet``` *safely copies wallet.dat to the specified file, which can be a directory or a path with filename.*
 - ```BumpFee``` *replaces an unconfirmed wallet transaction that signaled RBF with a new transaction that pays a higher fee.*
 - ```DumpPrivKey``` *returns the wallet-import-format (WIP) private key corresponding to an address. (But does not remove it from the wallet.)*
