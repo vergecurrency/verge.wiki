@@ -50,4 +50,9 @@
 [Electrum XVG FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-&-Common-Issues)  
 
 3.  Electrum-XVG-Tor Wallets  
-[Electrum XVG Tor FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues)  
+[Electrum XVG Tor FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues) 
+
+***
+# API References
+1. JSON
+[JSON RPC API Reference](https://github.com/vergecurrency/VERGE/wiki/JSON-RPC-API-Reference)
