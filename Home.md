@@ -3,7 +3,7 @@
 2.  [Electrum Wallets](https://github.com/vergecurrency/VERGE/wiki#electrum-wallets)
 3.  [FAQs / Common Issues with Wallets](https://github.com/vergecurrency/VERGE/wiki#faqs--common-issues)
 4.  [API Reference](https://github.com/vergecurrency/VERGE/wiki#api-references)
-
+5.  [Core Codebase Changelog](https://github.com/vergecurrency/VERGE/wiki#core-codebase-changelog)
 
 ***
 
@@ -56,3 +56,19 @@
 # API References
 1.  JSON  
 [JSON RPC API Reference](https://github.com/vergecurrency/VERGE/wiki/JSON-RPC-API-Reference) 
+
+
+***
+# Core Codebase Changelog
+VERGE is based upon BTC Core and as such will be updated periodically to ensure VERGE is operating on the most current version of BTC Core. Below are references to all the changes that have been implemented into VERGE thus far.
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
