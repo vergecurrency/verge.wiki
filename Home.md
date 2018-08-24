@@ -60,7 +60,9 @@
 
 ***
 # Core Codebase Changelog
-VERGE is based upon BTC Core and as such will be updated periodically to ensure VERGE is operating on the most current version of BTC Core. Below are references to all the changes that have been implemented into VERGE thus far.
+VERGE is based upon BTC Core and as such will be updated periodically to ensure VERGE is operating on the most current version of BTC Core. 
+
+Below are references to all the changes that have been implemented into VERGE thus far. 
 
 1.
 2.
