@@ -1,21 +1,22 @@
+# Block Chain RPC commands
 
-    - GetBestBlockHash: returns the header hash of the most recent block on the best block chain.
-    - GetBlock: gets a block with a particular header hash from the local block database either as a JSON object or as a serialized block.
-    - GetBlockChainInfo: provides information about the current state of the block chain.
-    - GetBlockCount: returns the number of blocks in the local best block chain.
-    - GetBlockHash: returns the header hash of a block at the given height in the local best block chain.
-    - GetBlockHeader: gets a block header with a particular header hash from the local block database either as a JSON object or as a serialized block header.
-    - GetChainTips: returns information about the highest-height block (tip) of each local block chain.
-    - GetDifficulty: returns the proof-of-work difficulty as a multiple of the minimum difficulty.
-    - GetMemPoolAncestors: returns all in-mempool ancestors for a transaction in the mempool.
-    - GetMemPoolDescendants: returns all in-mempool descendants for a transaction in the mempool.
-    - GetMemPoolEntry: returns mempool data for given transaction (must be in mempool).
-    - GetMemPoolInfo: returns information about the node’s current transaction memory pool.
-    - GetRawMemPool: returns all transaction identifiers (TXIDs) in the memory pool as a JSON array, or detailed information about each transaction in the memory pool as a JSON object.
-    - GetTxOut: returns details about a transaction output. Only unspent transaction outputs (UTXOs) are guaranteed to be available.
-    - GetTxOutProof: returns a hex-encoded proof that one or more specified transactions were included in a block.
-    - GetTxOutSetInfo: returns statistics about the confirmed unspent transaction output (UTXO) set. Note that this call may take some time and that it only counts outputs from confirmed transactions—it does not count outputs from the memory pool.
-    - PreciousBlock: treats a block as if it were received before others with the same work.
-    - PruneBlockChain: prunes the blockchain up to a specified height or timestamp.
-    - VerifyChain: verifies each entry in the local block chain database.
-    - VerifyTxOutProof: verifies that a proof points to one or more transactions in a block, returning the transactions the proof commits to and throwing an RPC error if the block is not in our best block chain.
+- ```GetBestBlockHash``` *returns the header hash of the most recent block on the best block chain.*
+- ```GetBlock``` *gets a block with a particular header hash from the local block database either as a JSON object or as a serialized block.*
+- ```GetBlockChainInfo``` *provides information about the current state of the block chain.*
+- ```GetBlockCount``` *returns the number of blocks in the local best block chain.*
+- ```GetBlockHash``` *returns the header hash of a block at the given height in the local best block chain.*
+- ```GetBlockHeader``` *gets a block header with a particular header hash from the local block database either as a JSON object or as a serialized block header.*
+- ```GetChainTips``` *returns information about the highest-height block (tip) of each local block chain.*
+- ```GetDifficulty``` *returns the proof-of-work difficulty as a multiple of the minimum difficulty.*
+- ```GetMemPoolAncestors``` *returns all in-mempool ancestors for a transaction in the mempool.*
+- ```GetMemPoolDescendants``` *returns all in-mempool descendants for a transaction in the mempool.*
+- ```GetMemPoolEntry``` *returns mempool data for given transaction (must be in mempool).*
+- ```GetMemPoolInfo``` *returns information about the node’s current transaction memory pool.*
+- ```GetRawMemPool``` *returns all transaction identifiers (TXIDs) in the memory pool as a JSON array, or detailed information about each transaction in the memory pool as a JSON object.*
+- ```GetTxOut``` *returns details about a transaction output. Only unspent transaction outputs (UTXOs) are guaranteed to be available.*
+- ```GetTxOutProof``` *returns a hex-encoded proof that one or more specified transactions were included in a block.*
+- ```GetTxOutSetInfo``` *returns statistics about the confirmed unspent transaction output (UTXO) set. Note that this call may take some time and that it only counts outputs from confirmed transactions—it does not count outputs from the memory pool.*
+- ```PreciousBlock``` *treats a block as if it were received before others with the same work.*
+- ```PruneBlockChain``` *prunes the blockchain up to a specified height or timestamp.*
+- ```VerifyChain``` *verifies each entry in the local block chain database.*
+- ```VerifyTxOutProof``` *verifies that a proof points to one or more transactions in a block, returning the transactions the proof commits to and throwing an RPC error if the block is not in our best block chain.*
