@@ -2,7 +2,7 @@
 1.  [QT Wallets](https://github.com/vergecurrency/VERGE/wiki#qt-wallets)  
 2.  [Electrum Wallets](https://github.com/vergecurrency/VERGE/wiki#electrum-wallets)
 3.  [FAQs / Common Issues with Wallets](https://github.com/vergecurrency/VERGE/wiki#faqs--common-issues)
-4.  [JSON RPC API Reference](https://github.com/vergecurrency/VERGE/wiki/JSON-RPC-API-Reference)
+4.  [API Reference](https://github.com/vergecurrency/VERGE/wiki/JSON-RPC-API-Reference)
 
 
 ***
@@ -54,5 +54,5 @@
 
 ***
 # API References
-1. JSON
-[JSON RPC API Reference](https://github.com/vergecurrency/VERGE/wiki/JSON-RPC-API-Reference)
+1.  JSON  
+[JSON RPC API Reference](https://github.com/vergecurrency/VERGE/wiki/JSON-RPC-API-Reference) 
