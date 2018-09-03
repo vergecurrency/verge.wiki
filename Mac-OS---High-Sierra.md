@@ -1,0 +1,1 @@
+How to: Install the latest Verge Qt Wallet — Mac High Sierra
