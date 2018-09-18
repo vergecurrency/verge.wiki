@@ -46,9 +46,14 @@ So upgrading is as simple as unzipping the new files, and running it.  Your new 
 
 # Wallet takes over an hour to open
 
-At this time, we are fully aware of the problem with the QT wallet taking over an hour to open each time.  Unfortunately, there is no currently workaround and no fix.
+At this time, we are fully aware of the problem with the QT wallet taking over an hour to open each time.  Unfortunately, there is no currently workaround and no fix.  
 
-However, we are currently working on a new codebase, which will come with a brand new updated QT wallet, and the problem will be resolved.  Please bear with us, good things are coming !
+However, we are currently working on a new codebase, which will come with a brand new updated QT wallet, and the problem will be resolved.  Please bear with us, good things are coming, including:  
+* a brand new Electron wallet - https://github.com/vergecurrency/vWallet  
+* iPhone App  
+
+Consider using our Electrum Tor wallet if you find the QT wallet too unusable.  Here is a link to the instructions:  
+https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-Beginner's-Guide  
 
 ***
 
