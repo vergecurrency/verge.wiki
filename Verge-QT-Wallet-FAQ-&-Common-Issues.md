@@ -3,7 +3,7 @@
 Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for problems with Electrum
 
 ## Index:  
-[Wallet takes over an hour to open](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#how-do-i-upgrade)
+[Wallet takes over an hour to open](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-&-Common-Issues#wallet-takes-over-an-hour-to-open)  
 [How do I upgrade?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#how-do-i-upgrade)  
 [Syncing stuck / taking forever](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#syncing-is-slow--stuck--will-take-forever)  
 [Funds aren't showing in wallet](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#funds-arent-showing)  
