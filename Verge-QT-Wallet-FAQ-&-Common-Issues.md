@@ -3,6 +3,7 @@
 Please refer to the Electrum FAQ & Common Issues pages (Tor or Clearnet) for problems with Electrum
 
 ## Index:  
+[Wallet takes over an hour to open](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#how-do-i-upgrade)
 [How do I upgrade?](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#how-do-i-upgrade)  
 [Syncing stuck / taking forever](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#syncing-is-slow--stuck--will-take-forever)  
 [Funds aren't showing in wallet](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#funds-arent-showing)  
@@ -43,6 +44,13 @@ So upgrading is as simple as unzipping the new files, and running it.  Your new 
 
 ***
 
+# Wallet takes over an hour to open
+
+At this time, we are fully aware of the problem with the QT wallet taking over an hour to open each time.  Unfortunately, there is no currently workaround and no fix.
+
+However, we are currently working on a new codebase, which will come with a brand new updated QT wallet, and the problem will be resolved.  Please bear with us, good things are coming !
+
+***
 
 # Syncing is slow / stuck / will take forever  
   
