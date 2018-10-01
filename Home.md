@@ -31,7 +31,7 @@
 ## Electrum Wallets
 
 ### Electrum-XVG "Clearnet" Wallet
-[Electrum XVG "Clearnet" Beginner's Guide](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-%22Clearnet%22-Beginner's-Guide)
+[Electrum XVG "Clearnet" Beginner's Guide](https://verge.zendesk.com/hc/en-us/articles/360015942112--Clearnet-Electrum-XVG-Beginner-s-Guide)
 
 ### Electrum-XVG Tor Wallet
 [Verge Tor Electrum Beginner's Guide](https://verge.zendesk.com/hc/en-us/articles/360015942172--Tor-Electrum-XVG-Beginner-s-Guide)
