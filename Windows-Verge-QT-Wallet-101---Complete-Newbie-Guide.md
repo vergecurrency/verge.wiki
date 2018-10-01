@@ -1,2 +1,2 @@
 moved to:  
-[Windows Verge QT Wallet Beginner's Guide](https://github.com/vergecurrency/VERGE/wiki/Windows-Verge-QT-Wallet-Beginner's-Guide)
+https://verge.zendesk.com/hc/en-us/articles/360007059592-Verge-Qt-Wallet-Installation-Guide-for-Windows
