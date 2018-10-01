@@ -38,15 +38,9 @@
 
 
 ***
-# FAQs & Common Issues
-1.  QT Wallets  
-[Verge QT Wallet FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-&-Common-Issues)  
-
-2.  Electrum-XVG Wallets  
-[Electrum XVG FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-FAQ-&-Common-Issues)  
-
-3.  Electrum-XVG-Tor Wallets  
-[Electrum XVG Tor FAQ & Common Issues](https://github.com/vergecurrency/VERGE/wiki/Electrum-XVG-Tor-FAQ-&-Common-Issues) 
+# FAQs & Common Issues  
+We are transitioning all technical assistance guides to Zendesk.  Please visit here for FAQs and Common Issue guides:  
+[Verge Zendesk](https://verge.zendesk.com/hc/en-us/categories/360000975931-Technical-Assistance)  
 
 ***
 # API References
