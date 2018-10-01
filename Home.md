@@ -45,7 +45,7 @@ We are transitioning all technical assistance guides to Zendesk.  Please visit h
 ***
 # API References
 1.  RPC Commands  
-[Command Index](https://github.com/vergecurrency/VERGE/wiki/VERGE-RPC-Command-Index) 
+[Command Index](https://verge.zendesk.com/hc/en-us/articles/360016162471-RPC-Command-Documentation) 
 
 
 ***
