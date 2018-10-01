@@ -14,7 +14,7 @@
 
 ### Windows
 
-[Verge QT Wallet - Windows Guide for Beginners](https://github.com/vergecurrency/VERGE/wiki/Windows-Verge-QT-Wallet-Beginner's-Guide)
+[Verge QT Wallet - Windows Guide for Beginners](https://verge.zendesk.com/hc/en-us/articles/360007059592-Verge-Qt-Wallet-Installation-Guide-for-Windows)
 
 [Upgrading Verge QT Wallet - Windows](https://github.com/vergecurrency/VERGE/wiki/Verge-QT-Wallet-FAQ-%26-Common-Issues#how-do-i-upgrade)  
 
