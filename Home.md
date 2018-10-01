@@ -17,7 +17,7 @@
 [Verge QT Wallet - Windows Guide for Beginners](https://verge.zendesk.com/hc/en-us/articles/360007059592-Verge-Qt-Wallet-Installation-Guide-for-Windows)
 
 ### Mac
-[Install Walk-through](https://verge.zendesk.com/hc/en-us/articles/360007364291-Verge-Qt-Wallet-Installation-Guide-for-Mac)
+[Verge QT Wallet - OS X Guide for Beginners](https://verge.zendesk.com/hc/en-us/articles/360007364291-Verge-Qt-Wallet-Installation-Guide-for-Mac)
 
 [Other Mac QT YouTube Videos by XVGMonk](https://www.youtube.com/channel/UC_SrUj8cu9F-OzWuLJ-oldQ/videos)
 
