@@ -1,3 +1,3 @@
-# API References
-1.  RPC Commands  
-[Command Index](https://github.com/vergecurrency/VERGE/wiki/VERGE-RPC-Command-Index) 
+# References
+1.  [HTTP API](https://github.com/vergecurrency/VERGE/wiki/(HTTP-API)-RPC-commands) 
+2.  [P2P API](#)
