@@ -6,5 +6,5 @@
 2.  [P2P API](#)
 
 # Mining Verge
-1.  [HTTP API](https://github.com/vergecurrency/VERGE/wiki/(HTTP-API)-RPC-commands) 
-2.  [P2P API](#)
+1.  [Base Setup](#) 
+2.  [Mining Rules](#) 
