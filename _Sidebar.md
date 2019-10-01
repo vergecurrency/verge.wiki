@@ -1,6 +1,6 @@
 # Reference Implementation
 [Bitcoin Developer Reference](https://bitcoin.org/en/developer-reference)
 
-# References
+# Verge References
 1.  [HTTP API](https://github.com/vergecurrency/VERGE/wiki/(HTTP-API)-RPC-commands) 
 2.  [P2P API](#)
