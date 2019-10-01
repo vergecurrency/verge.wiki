@@ -1,10 +1,8 @@
-# Blockchain RPC
-
-### General
+## General
 
 Remote Procedure Call (RPC) is a protocol that one program can use to request a service from a program located in another computer on a network without having to understand the network's details. A procedure call is also sometimes known as a function call or a subroutine call. Source: [RPC](https://searchapparchitecture.techtarget.com/definition/Remote-Procedure-Call-RPC)
 
-### Blockchain-based RPC calls
+## Blockchain-based RPC calls
 
 - `GetBestBlockHash` returns the header hash of the most recent block on the best blockchain.
 - `GetBlock` gets a block with a particular header hash from the local block database either as a JSON object or as a serialized block.
@@ -28,7 +26,7 @@ Remote Procedure Call (RPC) is a protocol that one program can use to request a 
 - `VerifyTxOutProof` verifies that a proof points to one or more transactions in a block, returning the transactions the proof commits to and throwing an RPC error if the block is not in our best block chain.
 - `Control` RPCs
 
-### Node-related RPC calls
+## Node-related RPC calls
 
 - `GetInfo` prints various information about the node and the network. Deprecated
 - `Help` lists all available public RPC commands, or gets help for the specified RPC. Commands which are unavailable will not be listed, such as wallet RPCs if wallet support is disabled.
@@ -41,7 +39,7 @@ Remote Procedure Call (RPC) is a protocol that one program can use to request a 
 - `GetMiningInfo` returns various mining-related information.
 - `GetNetworkHashPS` returns the estimated current or historical network hashes per second based on the last n blocks.
 
-### Network-related RPC calls
+## Network-related RPC calls
 
 - `PrioritiseTransaction` adds virtual priority or fee to a transaction, allowing it to be accepted into blocks mined by this node (or miners which use this node) with a lower priority or fee. (It can also remove virtual priority or fee, requiring the transaction have a higher priority or fee to be accepted into a locally-mined block.)
 - `SubmitBlock` accepts a block, verifies it is a valid addition to the block chain, and broadcasts it to the network. Extra parameters are ignored by Bitcoin Core but may be used by mining pools or other programs.
@@ -56,10 +54,10 @@ Remote Procedure Call (RPC) is a protocol that one program can use to request a 
 - `GetPeerInfo` returns data about each connected network node.
 - `ListBanned` lists all banned IPs/Subnets.
 - `Ping` sends a P2P ping message to all connected nodes to measure ping time. Results are provided by the getpeerinfo RPC pingtime and pingwait fields as decimal seconds. The P2P ping message is handled in a queue with all other commands, so it measures processing backlog, not just network ping.
-- `SetBan` attempts add or remove a IP/Subnet from the banned list.
+- `SetBan` attempts add or remove an IP/Subnet from the banned list.
 - `SetNetworkActive` disables/enables all P2P network activity.
 
-### Debugging RPC calls
+## Debugging RPC calls
 
 - `Raw` Transaction RPCs
 - `CreateRawTransaction` creates an unsigned serialized transaction that spends a previous output to a new output with a P2PKH or P2SH address. The transaction is not stored in the wallet or transmitted to the network.
