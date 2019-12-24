@@ -20,3 +20,6 @@ addnode "rje6q245yhiyn4setn5abjlcqwapxzgwbfksrscexyhv7ffjdasmvaqd.onion" add
 addnode "2zju2kcvt55h3v5dnghtduw5hrqqlt6nggngtyjnrjgybu7tqz4wvdad.onion" add
 ```
 
+### Add more peers
+
+Link to more peer-2-tor address can be found right at this link: <https://github.com/vergecurrency/VERGE/blob/26c8e103d4aa16454bfbc087b29d4ea3f569c6ba/src/chainparams.cpp#L141-L167>
