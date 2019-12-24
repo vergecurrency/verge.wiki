@@ -14,3 +14,4 @@
 
 # Wallet Support
 1. [Windows Installation](https://github.com/vergecurrency/VERGE/wiki/Wallet-Installation---Windows-10)
+2. [Connection Problems](https://github.com/vergecurrency/VERGE/wiki/No-connections-found)
