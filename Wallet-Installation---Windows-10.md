@@ -11,19 +11,15 @@
  
 ## 2. Blockchain Download:
 
-Optional but you really want this: [Download Blockchain](https://verge-blockchain.com/)
-The big zip file will be named like:  QT-Wallet_vX.Y_Verge-Blockchain.zip and it has to match your download version
+* [Download Blockchain](https://verge-blockchain.com/)
 
-Go ahead and fire off a download of it since it will take a few minutes. We'll come back to this later in the guide.
+1. The big zip file will be named like: QT-Wallet_vX.Y_Verge-Blockchain.zip and it has to match your download version
+2. Go ahead and fire off a download of it since it will take a few minutes. We'll come back to this later in the guide.
 
 ## 3. Integrating Blockchain Download:
 
 Create a folder under your installation location (Mostly: `C:\users\%currentuser%\AppData\Roaming\Verge`).  Unzip the blockchain files you downloaded in **Step 2** into this folder and re-launch your Verge Wallet and you will have minimal blocks to sync (est. ~ 10 mins of sync)
 
-
-***
-
- 
 ## Upgrading the Wallet:
 On the flip side, there's nothing to really "uninstall" either if you have older versions. If this is an "upgrade", just follow the install steps and create a new folder called like:
 C:\cryptowallets\Verge###\
