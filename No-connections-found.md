@@ -1,6 +1,6 @@
 # Check your firewall
 
-By default the wallet is running in TOR only mode, so please take care that your wallet is able to communicate with tor. If you country is blocked from tor please try to setup a tor bridge and/or run the wallet in `dynamic-network=1` mode.
+By default the wallet is running in TOR only mode, so please take care that your wallet is able to communicate with tor. If you country is blocked from tor please try to setup a tor bridge and/or run the wallet in `dynamic-network=1` (set this in the `%appdata%/VERGE/VERGE.conf` file) mode.
 
 # Manually add peers
 
