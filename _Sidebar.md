@@ -10,4 +10,7 @@
 
 # Mining Verge
 1.  [Base Setup](#) 
-2.  [Mining Rules](#) 
+2.  [Mining Rules](#)
+
+# Wallet Support
+1. [Windows Installation](https://github.com/vergecurrency/VERGE/wiki/Wallet-Installation---Windows-10)
