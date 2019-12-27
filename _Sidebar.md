@@ -9,7 +9,7 @@
 2.  [P2P API](https://github.com/vergecurrency/VERGE/wiki/P2P-API)
 
 ## Building Verge
-1. [Unix/Linux](#)
+1. [Unix/Linux](https://github.com/vergecurrency/VERGE/wiki/Building-on-Unix-Linux)
 
 # Mining Verge
 1.  [Base Setup](#) 
