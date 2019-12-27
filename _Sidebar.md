@@ -11,8 +11,8 @@
 ## Building Verge
 
 * [Unix/Linux](https://github.com/vergecurrency/VERGE/wiki/Building-on-Unix-Linux)
-* [Windows](https://github.com/vergecurrency/VERGE/wiki/Building-on-Unix-Linux)
-* [MacOS](https://github.com/vergecurrency/VERGE/wiki/Building-on-Unix-Linux)
+* [Windows](https://github.com/vergecurrency/VERGE/wiki/Building-on-MacOS)
+* [MacOS](https://github.com/vergecurrency/VERGE/wiki/Building-on-Windows)
 
 # Mining Verge
 1.  [Base Setup](#) 
