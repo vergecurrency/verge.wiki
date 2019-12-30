@@ -1,6 +1,4 @@
-# VERGE Source Code [XVG]
-
-## Specifications
+# Specifications
 Specification | Value
 --- | ---
 Protocol | PoW (proof of Work)
@@ -12,7 +10,7 @@ P2P port | 21102
 pre-mine | N/A
 ICO | N/A
 
-## Blockrewards
+# Blockrewards
 Block Number Range | Reward
 --- | ---
 0 to 14,000 | 200,000 coins
@@ -32,13 +30,13 @@ Block Number Range | Reward
 6,200,001 to 6,700,000 | 12.5 coins
 6,700,001 to 7,200,000 | 6.25 coins
 
-## Resources
+# Resources
 
 * [Blockchain Explorer](https://verge-blockchain.info/)
 * [Mining Pool List](https://vergecurrency.com/community/xvg-mining-pools/)
 * [Black Paper](https://vergecurrency.com/static/blackpaper/Verge-Anonymity-Centric-CryptoCurrency.pdf)
 
-### Community
+## Community
 
 * [Telegram](https://t.me/VERGExvg)
 * [Discord](https://discord.gg/vergecurrency)
@@ -46,7 +44,7 @@ Block Number Range | Reward
 * [Facebook](https://www.facebook.com/VERGEcurrency/)
 * [Reddit](https://www.reddit.com/r/vergecurrency/)
 
-## Wallets
+# Wallets
 
 Binary (pre-compiled) wallets are available on all platforms at [https://vergecurrency.com](https://vergecurrency.com/#wallets).
 
