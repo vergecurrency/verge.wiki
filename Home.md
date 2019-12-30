@@ -2,13 +2,13 @@
 Specification | Value
 --- | ---
 Protocol | PoW (proof of Work)
-Algorithms | scrypt, x17, Lyra2rev2, myr-groestl, & blake2s
-Blocktime | 30 seconds
-Total Supply | 16,500,000,000 XVG
+Algorithms | Scrypt, X17, Lyra2Rev2, Myriad-Groestl, Blake2S
+Time per block | avg. 30 seconds
+Total Supply | 16,555,000,000 XVG
 RPC port | 20102
 P2P port | 21102
-pre-mine | N/A
-ICO | N/A
+pre-mine | none
+ICO | none
 
 # Blockrewards
 Block Number Range | Reward
@@ -32,7 +32,7 @@ Block Number Range | Reward
 
 # Resources
 
-* [Blockchain Explorer](https://verge-blockchain.info/)
+* [Blockchain Explorer](https://vergeexplorer.com/)
 * [Mining Pool List](https://vergecurrency.com/community/xvg-mining-pools/)
 * [Black Paper](https://vergecurrency.com/static/blackpaper/Verge-Anonymity-Centric-CryptoCurrency.pdf)
 
